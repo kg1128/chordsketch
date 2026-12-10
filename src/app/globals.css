@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --cs-mono-stack: "JetBrains Mono", "IBM Plex Mono", "Cascadia Mono", Consolas, "Courier New", monospace;
+  --cs-serif-stack: "IBM Plex Serif", Georgia, Cambria, "Times New Roman", serif;
+}
+
+.cs-mono {
+  font-family: var(--cs-mono-stack);
+  font-variant-ligatures: none;
+  font-size: 14px;
+}
+
+.font-serif {
+  font-family: var(--cs-serif-stack);
+}
+
+@media (max-width: 640px) {
+  .cs-mono {
+    font-size: 12.5px;
+  }
+}
+
+/* Dedicated 1-Page US Letter Pianist Lead Sheet Print Stylesheet */
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0.36in 0.44in;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-size: 11px;
+  }
+
+  .cs-mono {
+    font-size: 11px !important;
+  }
+
+  .cs-chord-lane {
+    min-height: 25px !important;
+  }
+
+  .cs-chord-lane-tall {
+    min-height: 36px !important;
+  }
+
+  .cs-alt-lane {
+    min-height: 22px !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  .cs-chord-chip {
+    bottom: 5px !important;
+    padding: 0 !important;
+    background: transparent !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+  }
+
+  .cs-leader-tick {
+    height: 4px !important;
+  }
+
+  .cs-chord-chip > span:first-child {
+    font-size: 11px !important;
+  }
+
+  .cs-lyric-row {
+    line-height: 1.2 !important;
+  }
+
+  .cs-line-block,
+  .cs-section-block,
+  .cs-pass-section,
+  .cs-footnotes-footer {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cs-scroll-track {
+    overflow: visible !important;
+  }
+}

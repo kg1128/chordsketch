@@ -1,0 +1,640 @@
+{
+ "id": "sample-great-is-thy-faithfulness",
+ "title": "Great Is Thy Faithfulness",
+ "subtitle": "FAITHFULNESS (Chisholm / Runyan, 1923) - Eb Major, pass 2 lifts a half step to E Major",
+ "key": "Eb Major -> E Major",
+ "timeSignature": "3/4 (one chord per bar unless marked passing)",
+ "bpm": 84,
+ "updatedAt": "2026-11-28T19:52:50.839Z",
+ "passes": [
+  {
+   "id": "gitf-pass-1",
+   "label": "Pass 1 - Eb Major (Verse 1 & Chorus, then lifts 1/2 step)",
+   "keyOverride": "Eb Major",
+   "sections": [
+    {
+     "id": "gitf-p1-verse",
+     "label": "Verse 1",
+     "lines": [
+      {
+       "id": "gitf-p1-v-l1",
+       "lineNumber": "Line 1",
+       "lyrics": "Great is Thy faith-ful-ness, O God my Fa-ther,",
+       "chords": [
+        {
+         "id": "gitf-p1-v-l1-c1",
+         "symbol": "Ebmaj7",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p1-v-l1-c2",
+         "symbol": "Ab6/9",
+         "charIndex": 13
+        },
+        {
+         "id": "gitf-p1-v-l1-c3",
+         "symbol": "Bb9sus4",
+         "charIndex": 29
+        },
+        {
+         "id": "gitf-p1-v-l1-c4",
+         "symbol": "Ebmaj9",
+         "charIndex": 38
+        }
+       ]
+      },
+      {
+       "id": "gitf-p1-v-l2",
+       "lineNumber": "Line 2",
+       "lyrics": "There is no shad-ow of turn-ing with Thee;",
+       "chords": [
+        {
+         "id": "gitf-p1-v-l2-c1",
+         "symbol": "Abmaj7",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p1-v-l2-c2",
+         "symbol": "Eb/G",
+         "charIndex": 12
+        },
+        {
+         "id": "gitf-p1-v-l2-c3",
+         "symbol": "F9sus4",
+         "charIndex": 23
+        },
+        {
+         "id": "gitf-p1-v-l2-c4",
+         "symbol": "F7",
+         "charIndex": 32,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-v-l2-c5",
+         "symbol": "Bb",
+         "charIndex": 37
+        }
+       ]
+      },
+      {
+       "id": "gitf-p1-v-l3",
+       "lineNumber": "Line 3",
+       "lyrics": "Thou chang-est not, Thy com-pas-sions, they fail not;",
+       "chords": [
+        {
+         "id": "gitf-p1-v-l3-c1",
+         "symbol": "Bb7/Ab",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p1-v-l3-c2",
+         "symbol": "Eb/G",
+         "charIndex": 15
+        },
+        {
+         "id": "gitf-p1-v-l3-c3",
+         "symbol": "Abmaj7",
+         "charIndex": 24,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-v-l3-c4",
+         "symbol": "Eb/G",
+         "charIndex": 28
+        },
+        {
+         "id": "gitf-p1-v-l3-c5",
+         "symbol": "Abmaj9",
+         "charIndex": 44
+        }
+       ]
+      },
+      {
+       "id": "gitf-p1-v-l4",
+       "lineNumber": "Line 4",
+       "lyrics": "As Thou hast been, Thou for-ev-er wilt be.",
+       "chords": [
+        {
+         "id": "gitf-p1-v-l4-c1",
+         "symbol": "Am7b5",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p1-v-l4-c2",
+         "symbol": "Eb/Bb",
+         "charIndex": 13
+        },
+        {
+         "id": "gitf-p1-v-l4-c3",
+         "symbol": "Bb9sus4",
+         "charIndex": 28
+        },
+        {
+         "id": "gitf-p1-v-l4-c4",
+         "symbol": "Bb7",
+         "charIndex": 34,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-v-l4-c5",
+         "symbol": "Eb",
+         "charIndex": 39
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gitf-p1-chorus",
+     "label": "Chorus (lifts to E)",
+     "lines": [
+      {
+       "id": "gitf-p1-c-l1",
+       "lineNumber": "Line 5",
+       "lyrics": "Great is Thy faith-ful-ness! Great is Thy faith-ful-ness!",
+       "chords": [
+        {
+         "id": "gitf-p1-c-l1-c1",
+         "symbol": "Bb",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p1-c-l1-c2",
+         "symbol": "Bb/D",
+         "charIndex": 9,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-c-l1-c3",
+         "symbol": "Eb",
+         "charIndex": 13
+        },
+        {
+         "id": "gitf-p1-c-l1-c4",
+         "symbol": "C7",
+         "charIndex": 29
+        },
+        {
+         "id": "gitf-p1-c-l1-c5",
+         "symbol": "C7/E",
+         "charIndex": 38,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-c-l1-c6",
+         "symbol": "Fm7",
+         "charIndex": 42
+        }
+       ]
+      },
+      {
+       "id": "gitf-p1-c-l2",
+       "lineNumber": "Line 6",
+       "lyrics": "Morn-ing by morn-ing new mer-cies I see;",
+       "chords": [
+        {
+         "id": "gitf-p1-c-l2-c1",
+         "symbol": "Bb7/Ab",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p1-c-l2-c2",
+         "symbol": "Eb/G",
+         "charIndex": 12
+        },
+        {
+         "id": "gitf-p1-c-l2-c3",
+         "symbol": "F9sus4",
+         "charIndex": 25
+        },
+        {
+         "id": "gitf-p1-c-l2-c4",
+         "symbol": "F7",
+         "charIndex": 34,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-c-l2-c5",
+         "symbol": "Bb",
+         "charIndex": 36
+        }
+       ]
+      },
+      {
+       "id": "gitf-p1-c-l3",
+       "lineNumber": "Line 7",
+       "lyrics": "All I have need-ed Thy hand hath pro-vid-ed,",
+       "chords": [
+        {
+         "id": "gitf-p1-c-l3-c1",
+         "symbol": "Bb7/Ab",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p1-c-l3-c2",
+         "symbol": "Eb/G",
+         "charIndex": 11
+        },
+        {
+         "id": "gitf-p1-c-l3-c3",
+         "symbol": "Abmaj7",
+         "charIndex": 19,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-c-l3-c4",
+         "symbol": "Eb/G",
+         "charIndex": 23
+        },
+        {
+         "id": "gitf-p1-c-l3-c5",
+         "symbol": "Abmaj9",
+         "charIndex": 37
+        }
+       ]
+      },
+      {
+       "id": "gitf-p1-c-l4",
+       "lineNumber": "Line 8",
+       "lyrics": "Great is Thy faith-ful-ness, Lord, un-to me!",
+       "chords": [
+        {
+         "id": "gitf-p1-c-l4-c1",
+         "symbol": "Am7b5",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p1-c-l4-c2",
+         "symbol": "Eb/Bb",
+         "charIndex": 13
+        },
+        {
+         "id": "gitf-p1-c-l4-c3",
+         "symbol": "Bb9sus4",
+         "charIndex": 29
+        },
+        {
+         "id": "gitf-p1-c-l4-c4",
+         "symbol": "Bb7",
+         "charIndex": 38,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-c-l4-c5",
+         "symbol": "Eb6/9",
+         "charIndex": 41
+        },
+        {
+         "id": "gitf-p1-c-l4-c6",
+         "symbol": "Fm7",
+         "charIndex": 47,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p1-c-l4-c7",
+         "symbol": "F#m9",
+         "charIndex": 56,
+         "isPassing": true,
+         "footnoteRef": "**",
+         "sheetNote": "Key lift (1 bar, one chord per beat): keep Eb on top the whole time. It is the 7th of Fm7, the 6th of F#m9 and the 3rd (D#) of B13. Only the bass and inner voices slide up."
+        },
+        {
+         "id": "gitf-p1-c-l4-c8",
+         "symbol": "B13",
+         "charIndex": 65,
+         "isPassing": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gitf-pass-2",
+   "label": "Pass 2 - E Major (Verse 2 & Chorus)",
+   "keyOverride": "E Major",
+   "sections": [
+    {
+     "id": "gitf-p2-verse",
+     "label": "Verse 2 (In E Major)",
+     "lines": [
+      {
+       "id": "gitf-p2-v-l1",
+       "lineNumber": "Line 1",
+       "lyrics": "Sum-mer and win-ter, and spring-time and har-vest,",
+       "chords": [
+        {
+         "id": "gitf-p2-v-l1-c1",
+         "symbol": "Emaj7",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p2-v-l1-c2",
+         "symbol": "A6/9",
+         "charIndex": 12
+        },
+        {
+         "id": "gitf-p2-v-l1-c3",
+         "symbol": "B9sus4",
+         "charIndex": 25
+        },
+        {
+         "id": "gitf-p2-v-l1-c4",
+         "symbol": "D/E",
+         "charIndex": 41
+        },
+        {
+         "id": "ch-1795895089039-42jc",
+         "symbol": "G#7#5",
+         "charIndex": 52
+        }
+       ]
+      },
+      {
+       "id": "gitf-p2-v-l2",
+       "lineNumber": "Line 2",
+       "lyrics": "Sun, moon, and stars in their cours-es a-bove",
+       "chords": [
+        {
+         "id": "gitf-p2-v-l2-c1",
+         "symbol": "A#m7",
+         "charIndex": 0,
+         "sheetNote": "Lh: A# E# G#"
+        },
+        {
+         "id": "ch-1795894318640-zdx6",
+         "symbol": "D#7",
+         "charIndex": 11
+        },
+        {
+         "id": "gitf-p2-v-l2-c2",
+         "symbol": "G#m7",
+         "charIndex": 15
+        },
+        {
+         "id": "ch-1795894342688-n7hp",
+         "symbol": "C#7",
+         "charIndex": 24
+        },
+        {
+         "id": "gitf-p2-v-l2-c3",
+         "symbol": "F#9sus4",
+         "charIndex": 30
+        },
+        {
+         "id": "gitf-p2-v-l2-c4",
+         "symbol": "F#7",
+         "charIndex": 39,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p2-v-l2-c5",
+         "symbol": "B",
+         "charIndex": 41
+        }
+       ]
+      },
+      {
+       "id": "gitf-p2-v-l3",
+       "lineNumber": "Line 3",
+       "lyrics": "Join with all na-ture in man-i-fold wit-ness",
+       "chords": [
+        {
+         "id": "gitf-p2-v-l3-c1",
+         "symbol": "B7/A",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p2-v-l3-c2",
+         "symbol": "E/G#",
+         "charIndex": 14
+        },
+        {
+         "id": "gitf-p2-v-l3-c3",
+         "symbol": "Amaj7",
+         "charIndex": 22,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p2-v-l3-c4",
+         "symbol": "E/G#",
+         "charIndex": 25
+        },
+        {
+         "id": "gitf-p2-v-l3-c5",
+         "symbol": "Amaj9",
+         "charIndex": 36
+        }
+       ]
+      },
+      {
+       "id": "gitf-p2-v-l4",
+       "lineNumber": "Line 4",
+       "lyrics": "To Thy great faith-ful-ness, mer-cy, and love.",
+       "chords": [
+        {
+         "id": "gitf-p2-v-l4-c1",
+         "symbol": "A#m7b5",
+         "charIndex": 0,
+         "sheetNote": "top right voicing G# G#, then F# F#"
+        },
+        {
+         "id": "ch-1795893345513-vo0n",
+         "symbol": "Am6",
+         "charIndex": 7
+        },
+        {
+         "id": "gitf-p2-v-l4-c2",
+         "symbol": "G#m7",
+         "charIndex": 13
+        },
+        {
+         "id": "ch-1795893394346-z470",
+         "symbol": "Gdim7",
+         "charIndex": 19
+        },
+        {
+         "id": "gitf-p2-v-l4-c3",
+         "symbol": "F#m7",
+         "charIndex": 29
+        },
+        {
+         "id": "gitf-p2-v-l4-c4",
+         "symbol": "B7",
+         "charIndex": 37,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p2-v-l4-c5",
+         "symbol": "E",
+         "charIndex": 41
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gitf-p2-chorus",
+     "label": "Chorus (In E Major)",
+     "lines": [
+      {
+       "id": "gitf-p2-c-l1",
+       "lineNumber": "Line 5",
+       "lyrics": "Great is Thy faith-ful-ness! Great is Thy faith-ful-ness!",
+       "chords": [
+        {
+         "id": "gitf-p2-c-l1-c1",
+         "symbol": "B",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p2-c-l1-c2",
+         "symbol": "B/D#",
+         "charIndex": 9,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p2-c-l1-c3",
+         "symbol": "E",
+         "charIndex": 13
+        },
+        {
+         "id": "gitf-p2-c-l1-c4",
+         "symbol": "C#7",
+         "charIndex": 29
+        },
+        {
+         "id": "gitf-p2-c-l1-c5",
+         "symbol": "C#7/E#",
+         "charIndex": 38,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p2-c-l1-c6",
+         "symbol": "F#m7",
+         "charIndex": 42
+        }
+       ]
+      },
+      {
+       "id": "gitf-p2-c-l2",
+       "lineNumber": "Line 6",
+       "lyrics": "Morn-ing by morn-ing new mer-cies I see;",
+       "chords": [
+        {
+         "id": "gitf-p2-c-l2-c1",
+         "symbol": "B7/A",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p2-c-l2-c2",
+         "symbol": "E/G#",
+         "charIndex": 12
+        },
+        {
+         "id": "gitf-p2-c-l2-c3",
+         "symbol": "F#9sus4",
+         "charIndex": 25
+        },
+        {
+         "id": "gitf-p2-c-l2-c4",
+         "symbol": "F#7",
+         "charIndex": 34,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p2-c-l2-c5",
+         "symbol": "B",
+         "charIndex": 36
+        }
+       ]
+      },
+      {
+       "id": "gitf-p2-c-l3",
+       "lineNumber": "Line 7",
+       "lyrics": "All I have need-ed Thy hand hath pro-vid-ed,",
+       "chords": [
+        {
+         "id": "gitf-p2-c-l3-c1",
+         "symbol": "B7/A",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p2-c-l3-c2",
+         "symbol": "E/G#",
+         "charIndex": 11
+        },
+        {
+         "id": "gitf-p2-c-l3-c3",
+         "symbol": "Amaj7",
+         "charIndex": 19,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p2-c-l3-c4",
+         "symbol": "E/G#",
+         "charIndex": 23
+        },
+        {
+         "id": "gitf-p2-c-l3-c5",
+         "symbol": "Amaj7#5",
+         "charIndex": 37
+        },
+        {
+         "id": "ch-1795893756584-5mui",
+         "symbol": "A6",
+         "charIndex": 48
+        }
+       ]
+      },
+      {
+       "id": "gitf-p2-c-l4",
+       "lineNumber": "Line 8",
+       "lyrics": "Great is Thy faith-ful-ness, Lord, un-to me!",
+       "chords": [
+        {
+         "id": "gitf-p2-c-l4-c1",
+         "symbol": "A#m7b5",
+         "charIndex": 0
+        },
+        {
+         "id": "gitf-p2-c-l4-c2",
+         "symbol": "E/B",
+         "charIndex": 13
+        },
+        {
+         "id": "gitf-p2-c-l4-c3",
+         "symbol": "B9sus4",
+         "charIndex": 29
+        },
+        {
+         "id": "gitf-p2-c-l4-c4",
+         "symbol": "B7",
+         "charIndex": 38,
+         "isPassing": true
+        },
+        {
+         "id": "gitf-p2-c-l4-c5",
+         "symbol": "E6/9",
+         "charIndex": 41,
+         "isHold": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "*",
+   "text": "Chords follow the hymnal harmony (bass line Bb7/Ab -> Eb/G -> Ab, then Am7b5 -> Eb/Bb -> Bb7 -> Eb) with light color added (maj7, 6/9, 9sus4). Arranged by ear from the standard hymn, not taken from a recording. Verse 3 (\"Pardon for sin\") fits the same chords in either key."
+  },
+  {
+   "marker": "**",
+   "text": "Key lift, same move as Ella's Misty (Bb -> B: Cm7 -> C#m9 -> F#13 -> Bmaj9). Here: hold 'me' on Eb6/9 for a bar, then Fm7 -> F#m9 -> B13, one beat each, and land Emaj7 on the first word of pass 2. The melody note Eb never moves: it becomes D#, the 3rd of B13, and the new melody starts a half step up on G#."
+  }
+ ]
+}

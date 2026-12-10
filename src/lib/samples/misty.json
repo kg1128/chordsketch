@@ -1,0 +1,611 @@
+{
+ "id": "sample-misty",
+ "title": "Misty (chords only)",
+ "subtitle": "Erroll Garner, as recorded by Ella Fitzgerald and Paul Smith (1960)",
+ "key": "Bb Major -> B Major",
+ "timeSignature": "4/4 (rubato)",
+ "bpm": 60,
+ "updatedAt": "2026-11-28T15:51:24.188Z",
+ "passes": [
+  {
+   "id": "vf-pass-1",
+   "label": "Pass 1 - Bb Major (Intro & A1, 0:00-0:44)",
+   "keyOverride": "Bb Major",
+   "sections": [
+    {
+     "id": "vf-intro",
+     "label": "Intro (Solo Piano, 0:00-0:14)",
+     "lines": [
+      {
+       "id": "vf-l1",
+       "lineNumber": "Intro",
+       "lyrics": "_         _       _       _      _         _       _",
+       "chords": [
+        {
+         "id": "vf-c1",
+         "symbol": "Bbmaj7",
+         "charIndex": 0,
+         "timeSec": 0.26
+        },
+        {
+         "id": "vf-c2",
+         "symbol": "Cm9",
+         "charIndex": 10,
+         "timeSec": 1.79
+        },
+        {
+         "id": "vf-c3",
+         "symbol": "Dm7",
+         "charIndex": 18,
+         "timeSec": 3.82
+        },
+        {
+         "id": "vf-c4",
+         "symbol": "Bb",
+         "charIndex": 26,
+         "timeSec": 5.8
+        },
+        {
+         "id": "vf-c5",
+         "symbol": "Ebmaj9",
+         "charIndex": 33,
+         "timeSec": 7.54
+        },
+        {
+         "id": "vf-c6",
+         "symbol": "Cm7",
+         "charIndex": 43,
+         "timeSec": 10.3
+        },
+        {
+         "id": "vf-c7",
+         "symbol": "F13sus4",
+         "charIndex": 51,
+         "timeSec": 11.35
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vf-a1",
+     "label": "A1 (0:14-0:44, then lifts 1/2 step to B Major)",
+     "lines": [
+      {
+       "id": "vf-l2",
+       "lineNumber": "Line 1",
+       "lyrics": "_       _          _              _            _",
+       "chords": [
+        {
+         "id": "vf-c8",
+         "symbol": "F7b9",
+         "charIndex": 0,
+         "timeSec": 13.24
+        },
+        {
+         "id": "vf-c9",
+         "symbol": "Bbmaj9",
+         "charIndex": 8,
+         "timeSec": 15.25
+        },
+        {
+         "id": "vf-c10",
+         "symbol": "Fm9",
+         "charIndex": 19,
+         "timeSec": 19.31
+        },
+        {
+         "id": "vf-c11",
+         "symbol": "Bb13b9",
+         "charIndex": 34,
+         "timeSec": 21.5
+        },
+        {
+         "id": "vf-c12",
+         "symbol": "Ebmaj7",
+         "charIndex": 47,
+         "timeSec": 23.54
+        }
+       ]
+      },
+      {
+       "id": "vf-l3",
+       "lineNumber": "Line 2",
+       "lyrics": "                    _              _        _            _",
+       "chords": [
+        {
+         "id": "vf-c13",
+         "symbol": "Ebm9",
+         "charIndex": 20,
+         "timeSec": 27.47
+        },
+        {
+         "id": "vf-c14",
+         "symbol": "Ab13",
+         "charIndex": 35,
+         "timeSec": 29.55
+        },
+        {
+         "id": "vf-c15",
+         "symbol": "Bbmaj7",
+         "charIndex": 44,
+         "timeSec": 31.51
+        },
+        {
+         "id": "vf-c16",
+         "symbol": "Gm9",
+         "charIndex": 57,
+         "timeSec": 33.47
+        }
+       ]
+      },
+      {
+       "id": "vf-l4",
+       "lineNumber": "Line 3",
+       "lyrics": "      _       _                  _       _         _",
+       "chords": [
+        {
+         "id": "vf-c17",
+         "symbol": "Cm7",
+         "charIndex": 6,
+         "timeSec": 35.46
+        },
+        {
+         "id": "vf-c18",
+         "symbol": "F13",
+         "charIndex": 14,
+         "timeSec": 37.43
+        },
+        {
+         "id": "vf-c19",
+         "symbol": "Bbmaj9",
+         "charIndex": 33,
+         "timeSec": 39.61
+        },
+        {
+         "id": "vf-c20",
+         "symbol": "Cm7",
+         "charIndex": 41,
+         "isPassing": true,
+         "timeSec": 41.44
+        },
+        {
+         "id": "vf-c21",
+         "symbol": "C#m9",
+         "charIndex": 51,
+         "isPassing": true,
+         "timeSec": 43.32
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vf-pass-2",
+   "label": "Pass 2 - B Major (A2, Bridge, A3 & Tag, 0:45-2:50)",
+   "keyOverride": "B Major",
+   "sections": [
+    {
+     "id": "vf-a2",
+     "label": "A2 (0:45-1:15, In B Major)",
+     "lines": [
+      {
+       "id": "vf-l5",
+       "lineNumber": "Line 4",
+       "lyrics": "_       _          _              _              _",
+       "chords": [
+        {
+         "id": "vf-c22",
+         "symbol": "F#13",
+         "charIndex": 0,
+         "timeSec": 45.18
+        },
+        {
+         "id": "vf-c23",
+         "symbol": "Bmaj9",
+         "charIndex": 8,
+         "timeSec": 47.24
+        },
+        {
+         "id": "vf-c25",
+         "symbol": "F#m9",
+         "charIndex": 19,
+         "timeSec": 51.16
+        },
+        {
+         "id": "vf-c26",
+         "symbol": "B13",
+         "charIndex": 34,
+         "timeSec": 53.51
+        },
+        {
+         "id": "vf-c27",
+         "symbol": "Emaj9",
+         "charIndex": 49,
+         "timeSec": 55.72
+        }
+       ]
+      },
+      {
+       "id": "vf-l6",
+       "lineNumber": "Line 5",
+       "lyrics": "                   _     _       _            _        _",
+       "chords": [
+        {
+         "id": "vf-c28",
+         "symbol": "E7",
+         "charIndex": 19,
+         "timeSec": 59.75
+        },
+        {
+         "id": "vf-c29",
+         "symbol": "Em9",
+         "charIndex": 25,
+         "timeSec": 61
+        },
+        {
+         "id": "vf-c30",
+         "symbol": "A13",
+         "charIndex": 33,
+         "timeSec": 62.06
+        },
+        {
+         "id": "vf-c31",
+         "symbol": "B",
+         "charIndex": 46,
+         "timeSec": 64.2
+        },
+        {
+         "id": "vf-c32",
+         "symbol": "G#m9",
+         "charIndex": 55,
+         "timeSec": 66.17
+        }
+       ]
+      },
+      {
+       "id": "vf-l7",
+       "lineNumber": "Line 6",
+       "lyrics": "  _           _                  _       _           _",
+       "chords": [
+        {
+         "id": "vf-c33",
+         "symbol": "C#m9",
+         "charIndex": 2,
+         "timeSec": 68.29
+        },
+        {
+         "id": "vf-c34",
+         "symbol": "F#9",
+         "charIndex": 14,
+         "timeSec": 70.22
+        },
+        {
+         "id": "vf-c35",
+         "symbol": "B6/9",
+         "charIndex": 33,
+         "timeSec": 72.46
+        },
+        {
+         "id": "vf-c36",
+         "symbol": "D",
+         "charIndex": 41,
+         "isPassing": true,
+         "timeSec": 75
+        },
+        {
+         "id": "vf-c37",
+         "symbol": "Cadd9",
+         "charIndex": 53,
+         "isPassing": true,
+         "timeSec": 76.02
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vf-bridge",
+     "label": "B - Bridge (1:17-1:49, In B Major)",
+     "lines": [
+      {
+       "id": "vf-l8",
+       "lineNumber": "Line 7",
+       "lyrics": "_                         _           _          _",
+       "chords": [
+        {
+         "id": "vf-c38",
+         "symbol": "Bmaj9",
+         "charIndex": 0,
+         "timeSec": 77.03
+        },
+        {
+         "id": "vf-c39",
+         "symbol": "F#m7",
+         "charIndex": 26,
+         "timeSec": 80.45
+        },
+        {
+         "id": "vf-c40",
+         "symbol": "F#m(maj7)",
+         "charIndex": 38,
+         "timeSec": 82.53
+        },
+        {
+         "id": "vf-c41",
+         "symbol": "F#m7",
+         "charIndex": 49,
+         "isPassing": true,
+         "timeSec": 84.56
+        }
+       ]
+      },
+      {
+       "id": "vf-l9",
+       "lineNumber": "Line 8",
+       "lyrics": "    _                _           _",
+       "chords": [
+        {
+         "id": "vf-c42",
+         "symbol": "B7b9b13",
+         "charIndex": 4,
+         "timeSec": 86.58
+        },
+        {
+         "id": "vf-c43",
+         "symbol": "Emaj7",
+         "charIndex": 21,
+         "timeSec": 88.64
+        },
+        {
+         "id": "vf-c44",
+         "symbol": "A/E",
+         "charIndex": 33,
+         "timeSec": 90.65
+        }
+       ]
+      },
+      {
+       "id": "vf-l10",
+       "lineNumber": "Line 9",
+       "lyrics": "_         _           _                _       _",
+       "chords": [
+        {
+         "id": "vf-c45",
+         "symbol": "Emaj7",
+         "charIndex": 0,
+         "timeSec": 92.75
+        },
+        {
+         "id": "vf-c46",
+         "symbol": "C#m9",
+         "charIndex": 10,
+         "timeSec": 94.65
+        },
+        {
+         "id": "vf-c47",
+         "symbol": "Fm11",
+         "charIndex": 22,
+         "timeSec": 96.94
+        },
+        {
+         "id": "vf-c48",
+         "symbol": "Bb13",
+         "charIndex": 39,
+         "timeSec": 99.05
+        },
+        {
+         "id": "vf-c49",
+         "symbol": "Fm11",
+         "charIndex": 47,
+         "isPassing": true,
+         "timeSec": 101.09
+        }
+       ]
+      },
+      {
+       "id": "vf-l11",
+       "lineNumber": "Line 10",
+       "lyrics": "_      _       _           _",
+       "chords": [
+        {
+         "id": "vf-c50",
+         "symbol": "Bb13",
+         "charIndex": 0,
+         "timeSec": 102.09
+        },
+        {
+         "id": "vf-c51",
+         "symbol": "C#9sus4",
+         "charIndex": 7,
+         "timeSec": 103.17
+        },
+        {
+         "id": "vf-c52",
+         "symbol": "C#9",
+         "charIndex": 15,
+         "timeSec": 104.23
+        },
+        {
+         "id": "vf-c53",
+         "symbol": "F#13",
+         "charIndex": 27,
+         "timeSec": 105.22
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vf-a3",
+     "label": "A3 - Final A & Tag (1:50-2:50, In B Major)",
+     "lines": [
+      {
+       "id": "vf-l12",
+       "lineNumber": "Line 11",
+       "lyrics": "_  _       _      _     _            _                    _              _",
+       "chords": [
+        {
+         "id": "vf-c54",
+         "symbol": "Bm6",
+         "charIndex": 0,
+         "timeSec": 109.51
+        },
+        {
+         "id": "vf-c55",
+         "symbol": "D9",
+         "charIndex": 3,
+         "timeSec": 110.44
+        },
+        {
+         "id": "vf-c56",
+         "symbol": "C#m11",
+         "charIndex": 11,
+         "timeSec": 111.57
+        },
+        {
+         "id": "vf-c57",
+         "symbol": "F#9",
+         "charIndex": 18,
+         "timeSec": 112.58
+        },
+        {
+         "id": "vf-c58",
+         "symbol": "Bmaj7",
+         "charIndex": 24,
+         "timeSec": 113.92
+        },
+        {
+         "id": "vf-c59",
+         "symbol": "F#m7",
+         "charIndex": 37,
+         "timeSec": 118.01
+        },
+        {
+         "id": "vf-c60",
+         "symbol": "B13",
+         "charIndex": 58,
+         "timeSec": 120.1
+        },
+        {
+         "id": "vf-c61",
+         "symbol": "Emaj7",
+         "charIndex": 73,
+         "timeSec": 122.32
+        }
+       ]
+      },
+      {
+       "id": "vf-l13",
+       "lineNumber": "Line 12",
+       "lyrics": "                   _                  _        _           _",
+       "chords": [
+        {
+         "id": "vf-c62",
+         "symbol": "Em9",
+         "charIndex": 19,
+         "timeSec": 126.51
+        },
+        {
+         "id": "vf-c63",
+         "symbol": "A13",
+         "charIndex": 38,
+         "timeSec": 128.55
+        },
+        {
+         "id": "vf-c64",
+         "symbol": "B",
+         "charIndex": 47,
+         "timeSec": 130.68
+        },
+        {
+         "id": "vf-c65",
+         "symbol": "G#m9",
+         "charIndex": 59,
+         "timeSec": 132.6
+        }
+       ]
+      },
+      {
+       "id": "vf-l14",
+       "lineNumber": "Line 13",
+       "lyrics": "        _       _               _       _              _",
+       "chords": [
+        {
+         "id": "vf-c66",
+         "symbol": "C#m7",
+         "charIndex": 8,
+         "timeSec": 134.6
+        },
+        {
+         "id": "vf-c67",
+         "symbol": "F#9",
+         "charIndex": 16,
+         "timeSec": 136.75
+        },
+        {
+         "id": "vf-c68",
+         "symbol": "D#m7b5",
+         "charIndex": 32,
+         "timeSec": 141.27
+        },
+        {
+         "id": "vf-c69",
+         "symbol": "G#7b9#11",
+         "charIndex": 40,
+         "isPassing": true,
+         "timeSec": 143.41
+        },
+        {
+         "id": "vf-c70",
+         "symbol": "E/G#",
+         "charIndex": 55,
+         "isPassing": true,
+         "timeSec": 144.6
+        }
+       ]
+      },
+      {
+       "id": "vf-l15",
+       "lineNumber": "Tag",
+       "lyrics": "_               _       _           _",
+       "chords": [
+        {
+         "id": "vf-c71",
+         "symbol": "C#m9",
+         "charIndex": 0,
+         "timeSec": 146,
+         "durationSec": 8.3
+        },
+        {
+         "id": "vf-c72",
+         "symbol": "G6/9",
+         "charIndex": 16,
+         "timeSec": 154.37
+        },
+        {
+         "id": "vf-c73",
+         "symbol": "Cmaj13",
+         "charIndex": 24,
+         "timeSec": 155.38,
+         "durationSec": 8.1
+        },
+        {
+         "id": "vf-c74",
+         "symbol": "Bmaj9",
+         "charIndex": 36,
+         "isHold": true,
+         "timeSec": 163.55,
+         "durationSec": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footnotes": []
+}

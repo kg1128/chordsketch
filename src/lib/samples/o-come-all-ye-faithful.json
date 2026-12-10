@@ -1,0 +1,292 @@
+{
+ "id": "sample-o-come-all-ye-faithful",
+ "title": "O Come, All Ye Faithful",
+ "subtitle": "ADESTE FIDELES",
+ "key": "Bb Major",
+ "timeSignature": "4/4 (pickup on beat 4)",
+ "bpm": 76,
+ "updatedAt": "2026-11-25T17:13:09.839Z",
+ "passes": [
+  {
+   "id": "ocayf-main",
+   "label": "BASE + VARIATION 2",
+   "sections": [
+    {
+     "id": "ocayf-verse",
+     "label": "VERSE (Base: Lines 1–2 | Var 2: Line 3)",
+     "lines": [
+      {
+       "id": "ocayf-line-1",
+       "lineNumber": "Line 1",
+       "lyrics": "O come, all ye faith-ful, joy-ful and tri-um-phant,",
+       "chords": [
+        {
+         "id": "oc-l1-c1",
+         "symbol": "Bb",
+         "charIndex": 2
+        },
+        {
+         "id": "oc-l1-c2",
+         "symbol": "F/Eb",
+         "charIndex": 15
+        },
+        {
+         "id": "oc-l1-c3",
+         "symbol": "Bb/D",
+         "charIndex": 26
+        },
+        {
+         "id": "oc-l1-c4",
+         "symbol": "Eb",
+         "charIndex": 38
+        },
+        {
+         "id": "oc-l1-c5",
+         "symbol": "Bb/F",
+         "charIndex": 42
+        },
+        {
+         "id": "oc-l1-c6",
+         "symbol": "F",
+         "charIndex": 45
+        }
+       ]
+      },
+      {
+       "id": "ocayf-line-2",
+       "lineNumber": "Line 2",
+       "lyrics": "O come ye, O come ye to Beth-le-hem;",
+       "chords": [
+        {
+         "id": "oc-l2-c1",
+         "symbol": "Gm",
+         "charIndex": 2
+        },
+        {
+         "id": "oc-l2-c2",
+         "symbol": "C7",
+         "charIndex": 13
+        },
+        {
+         "id": "oc-l2-c3",
+         "symbol": "F",
+         "charIndex": 18
+        },
+        {
+         "id": "oc-l2-c4",
+         "symbol": "Bb",
+         "charIndex": 21
+        },
+        {
+         "id": "oc-l2-c5",
+         "symbol": "F/C",
+         "charIndex": 24
+        },
+        {
+         "id": "oc-l2-c6",
+         "symbol": "C",
+         "charIndex": 29
+        },
+        {
+         "id": "oc-l2-c7",
+         "symbol": "F",
+         "charIndex": 32
+        }
+       ]
+      },
+      {
+       "id": "ocayf-line-3",
+       "lineNumber": "Line 3 — Var 2",
+       "lyrics": "Come and be-hold Him, born the King of an-gels;",
+       "chords": [
+        {
+         "id": "oc-l3-c1",
+         "symbol": "Dm7b5",
+         "charIndex": 0
+        },
+        {
+         "id": "oc-l3-c2",
+         "symbol": "G7",
+         "charIndex": 9
+        },
+        {
+         "id": "oc-l3-c3",
+         "symbol": "Cm7",
+         "charIndex": 12
+        },
+        {
+         "id": "oc-l3-c4",
+         "symbol": "Bb/D",
+         "charIndex": 17
+        },
+        {
+         "id": "oc-l3-c5",
+         "symbol": "Cm/Eb",
+         "charIndex": 22
+        },
+        {
+         "id": "oc-l3-c6",
+         "symbol": "C7/E",
+         "charIndex": 31
+        },
+        {
+         "id": "oc-l3-c7",
+         "symbol": "F",
+         "charIndex": 39
+        },
+        {
+         "id": "oc-l3-c8",
+         "symbol": "/Eb",
+         "charIndex": 42
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ocayf-refrain",
+     "label": "REFRAIN (Var 2: Lines 4–7)",
+     "lines": [
+      {
+       "id": "ocayf-line-4",
+       "lineNumber": "Line 4",
+       "lyrics": "O come, let us a-dore Him,",
+       "chords": [
+        {
+         "id": "oc-l4-c1",
+         "symbol": "Bb/D",
+         "charIndex": 2
+        },
+        {
+         "id": "oc-l4-c2",
+         "symbol": "F/C",
+         "charIndex": 8
+        },
+        {
+         "id": "oc-l4-c3",
+         "symbol": "Bb/D",
+         "charIndex": 12
+        },
+        {
+         "id": "oc-l4-c4",
+         "symbol": "F/Eb",
+         "charIndex": 15
+        },
+        {
+         "id": "oc-l4-c5",
+         "symbol": "Bb/D",
+         "charIndex": 17
+        },
+        {
+         "id": "oc-l4-c6",
+         "symbol": "Bb",
+         "charIndex": 22
+        }
+       ]
+      },
+      {
+       "id": "ocayf-line-5",
+       "lineNumber": "Line 5",
+       "lyrics": "O come, let us a-dore Him,",
+       "chords": [
+        {
+         "id": "oc-l5-c1",
+         "symbol": "Ebmaj7",
+         "charIndex": 2
+        },
+        {
+         "id": "oc-l5-c2",
+         "symbol": "Ebm(maj7)",
+         "charIndex": 17
+        },
+        {
+         "id": "oc-l5-c3",
+         "symbol": "Ebm6",
+         "charIndex": 22
+        }
+       ]
+      },
+      {
+       "id": "ocayf-line-6",
+       "lineNumber": "Line 6",
+       "lyrics": "O come, let us a-dore Him,",
+       "chords": [
+        {
+         "id": "oc-l6-c1",
+         "symbol": "Cm7",
+         "charIndex": 2
+        },
+        {
+         "id": "oc-l6-c2",
+         "symbol": "Bb/D",
+         "charIndex": 8
+        },
+        {
+         "id": "oc-l6-c3",
+         "symbol": "Cm/Eb",
+         "charIndex": 12
+        },
+        {
+         "id": "oc-l6-c4",
+         "symbol": "C7/E",
+         "charIndex": 15
+        },
+        {
+         "id": "oc-l6-c5",
+         "symbol": "F",
+         "charIndex": 17
+        },
+        {
+         "id": "oc-l6-c6",
+         "symbol": "/Eb",
+         "charIndex": 20,
+         "isPassing": true
+        },
+        {
+         "id": "oc-l6-c7",
+         "symbol": "Bb/D",
+         "charIndex": 22
+        },
+        {
+         "id": "oc-l6-c8",
+         "symbol": "Eb",
+         "charIndex": 27,
+         "isPassing": true
+        }
+       ]
+      },
+      {
+       "id": "ocayf-line-7",
+       "lineNumber": "Line 7",
+       "lyrics": "Christ the Lord!",
+       "chords": [
+        {
+         "id": "oc-l7-c1",
+         "symbol": "Bb/F",
+         "charIndex": 0
+        },
+        {
+         "id": "oc-l7-c2",
+         "symbol": "Eb/F",
+         "charIndex": 7
+        },
+        {
+         "id": "oc-l7-c3",
+         "symbol": "F9sus4",
+         "charIndex": 10,
+         "isPassing": true
+        },
+        {
+         "id": "oc-l7-c4",
+         "symbol": "Bb",
+         "charIndex": 11
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footnotes": []
+}

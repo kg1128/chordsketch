@@ -1,13 +1,14 @@
 'use client';
 
 import React, { useState } from 'react';
-import { FileCode2, FileJson, Music2, Upload, X } from 'lucide-react';
+import { FileCode2, FileJson, Library, Music2, Upload, X } from 'lucide-react';
 import {
   importFromChordPro,
   seedSongFromPlainLyrics,
   validateAndImportSongJson,
 } from '@/lib/chordpro';
 import { COMMON_KEYS } from '@/lib/music';
+import { copySampleSheet, SAMPLE_SHEETS } from '@/lib/sample-sheets';
 import { Song } from '@/types/chordsketch';
 
 interface SeedImportModalProps {
@@ -16,7 +17,7 @@ interface SeedImportModalProps {
   onImportSong: (song: Song, sourceLabel: string) => void;
 }
 
-type ModalTab = 'lyrics' | 'chordpro' | 'json';
+type ModalTab = 'lyrics' | 'chordpro' | 'json' | 'samples';
 
 const SAMPLE_PLAIN_SEED = `[Verse 1]
 Be Thou my Vi-sion, O Lord of my heart;
@@ -123,7 +124,7 @@ export function SeedImportModal({ open, onClose, onImportSong }: SeedImportModal
           <div>
             <h2 className="text-base font-bold text-stone-900">Seed Song or Import Sheet</h2>
             <p className="text-xs text-stone-500">
-              Paste plain lyrics (split into sections automatically), ChordPro, or a JSON backup.
+              Paste plain lyrics (split into sections automatically), ChordPro, or a JSON backup, or load a sample.
             </p>
           </div>
           <button
@@ -182,6 +183,21 @@ export function SeedImportModal({ open, onClose, onImportSong }: SeedImportModal
             >
               <FileJson className="h-3.5 w-3.5" />
               JSON Backup
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setTab('samples');
+                setError(null);
+              }}
+              className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold ${
+                tab === 'samples'
+                  ? 'bg-stone-900 text-white'
+                  : 'text-stone-600 hover:bg-stone-200/70'
+              }`}
+            >
+              <Library className="h-3.5 w-3.5" />
+              Samples
             </button>
           </div>
 
@@ -297,6 +313,32 @@ export function SeedImportModal({ open, onClose, onImportSong }: SeedImportModal
             </div>
           )}
 
+          {tab === 'samples' && (
+            <ul className="space-y-2">
+              {SAMPLE_SHEETS.map((sample) => (
+                <li
+                  key={sample.id}
+                  className="flex items-center justify-between gap-3 rounded-lg border border-stone-200 p-3"
+                >
+                  <div className="min-w-0">
+                    <p className="text-sm font-bold text-stone-900">{sample.title}</p>
+                    <p className="text-xs text-stone-500">{sample.subtitle}</p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onImportSong(copySampleSheet(sample), 'Loaded sample');
+                      onClose();
+                    }}
+                    className="shrink-0 rounded-md border border-stone-300 bg-white px-3 py-1.5 text-xs font-semibold text-stone-800 hover:bg-stone-100"
+                  >
+                    Load
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+
           {error && (
             <div className="mt-3 rounded-md border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-medium text-rose-800">
               {error}
@@ -311,12 +353,14 @@ export function SeedImportModal({ open, onClose, onImportSong }: SeedImportModal
             >
               Cancel
             </button>
-            <button
-              type="submit"
-              className="rounded-md bg-indigo-600 px-4 py-1.5 text-xs font-semibold text-white shadow-xs hover:bg-indigo-700"
-            >
-              Create Sheet
-            </button>
+            {tab !== 'samples' && (
+              <button
+                type="submit"
+                className="rounded-md bg-indigo-600 px-4 py-1.5 text-xs font-semibold text-white shadow-xs hover:bg-indigo-700"
+              >
+                Create Sheet
+              </button>
+            )}
           </div>
         </form>
       </div>

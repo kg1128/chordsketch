@@ -492,6 +492,7 @@ export function validateAndImportSongJson(rawJson: string): Song {
                         ...(c.isPassing ? { isPassing: true } : {}),
                         ...(c.isHold ? { isHold: true } : {}),
                         ...(c.footnoteRef ? { footnoteRef: String(c.footnoteRef) } : {}),
+                        ...(c.sheetNote ? { sheetNote: String(c.sheetNote) } : {}),
                         ...(typeof c.timeSec === 'number' && Number.isFinite(c.timeSec)
                           ? { timeSec: c.timeSec }
                           : {}),
@@ -520,6 +521,7 @@ export function validateAndImportSongJson(rawJson: string): Song {
                               ...(c.isPassing ? { isPassing: true } : {}),
                               ...(c.isHold ? { isHold: true } : {}),
                               ...(c.footnoteRef ? { footnoteRef: String(c.footnoteRef) } : {}),
+                              ...(c.sheetNote ? { sheetNote: String(c.sheetNote) } : {}),
                             }))
                           : [],
                       }

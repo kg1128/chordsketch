@@ -11,6 +11,7 @@ A lead-sheet and reharmonization studio for pianists. Place chords directly over
 - Add an alternate chord row to a line, or stack a substitute above a single chord
 - Duplicate and modulate passes, and transpose to any key
 - Auto-save, with version history
+- Start from a sample sheet (Seed / Import, then Samples)
 - Export to a one-page US Letter PDF (through print), ChordPro (`.cho`) or JSON
 
 ## Run it
@@ -47,3 +48,5 @@ npm run build
 ## License
 
 [MIT](LICENSE)
+
+The MIT license covers the code. The sample songs belong to their respective owners. Misty and Kyogenshou include chords only, with blank lyric lines for you to fill in.

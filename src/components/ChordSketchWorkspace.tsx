@@ -15,6 +15,7 @@ import {
   History,
   Layers,
   Music,
+  Piano,
   Play,
   Plus,
   Printer,
@@ -47,6 +48,7 @@ import {
 import { createBlankSong, createStarterSong } from '@/lib/sample-song';
 import { deleteSnapshotsForSong, loadSnapshots, loadSongLibrary, saveSnapshot, saveSongLibrary } from '@/lib/storage';
 import { ChordLookupModal } from './ChordLookupModal';
+import { FreePlayPanel } from './FreePlayPanel';
 import { HistoryDrawer } from './HistoryDrawer';
 import { LyricLineRow } from './LyricLineRow';
 import { SeedImportModal } from './SeedImportModal';
@@ -92,6 +94,7 @@ export function ChordSketchWorkspace() {
   const sessionBaselineSavedRef = useRef<Set<string>>(new Set());
   const lastTextEditRef = useRef<{ songId: string; ts: number }>({ songId: '', ts: 0 });
 
+  const [workspaceMode, setWorkspaceMode] = useState<'sheet' | 'freeplay'>('sheet');
   const [layoutView, setLayoutView] = useState<LayoutView>('stacked');
   const [focusedPassId, setFocusedPassId] = useState<string>('');
   const [compareRightPassId, setCompareRightPassId] = useState<string>('');
@@ -968,6 +971,45 @@ export function ChordSketchWorkspace() {
               </span>
             </div>
 
+            <div
+              role="tablist"
+              aria-label="Workspace mode"
+              className="inline-flex items-center rounded-lg border border-stone-200 bg-stone-100 p-0.5 text-xs"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected={workspaceMode === 'sheet'}
+                data-testid="tab-lead-sheet"
+                onClick={() => setWorkspaceMode('sheet')}
+                className={`rounded-md px-2.5 py-1 font-semibold transition-colors ${
+                  workspaceMode === 'sheet'
+                    ? 'bg-white text-stone-950 shadow-2xs'
+                    : 'text-stone-600 hover:text-stone-900'
+                }`}
+              >
+                Lead Sheet
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={workspaceMode === 'freeplay'}
+                data-testid="tab-free-play"
+                onClick={() => {
+                  handleStopPlayback();
+                  setWorkspaceMode('freeplay');
+                }}
+                className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 font-semibold transition-colors ${
+                  workspaceMode === 'freeplay'
+                    ? 'bg-indigo-600 text-white shadow-2xs'
+                    : 'text-stone-600 hover:text-stone-900'
+                }`}
+              >
+                <Piano className="h-3.5 w-3.5" />
+                <span>Free Play</span>
+              </button>
+            </div>
+
             <select
               aria-label="Active Song"
               value={song.id}
@@ -1327,8 +1369,12 @@ export function ChordSketchWorkspace() {
         )}
       </header>
 
-      {/* MAIN LEAD SHEET WORKSPACE */}
+      {/* MAIN WORKSPACE */}
       <main className="cs-print-sheet mx-auto max-w-6xl px-3 py-5 sm:px-6 print:max-w-none print:p-0">
+        {workspaceMode === 'freeplay' ? (
+          <FreePlayPanel songKey={song.key} />
+        ) : (
+        <>
         {/* Engraved Lead Sheet Header */}
         <div className="cs-sheet-header mb-4 rounded-xl border border-stone-200 bg-white px-5 py-4 shadow-xs print:mb-3 print:rounded-none print:border-x-0 print:border-t-0 print:border-b-2 print:border-black print:px-0 print:py-1.5 print:shadow-none">
           <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end print:flex-row print:items-baseline">
@@ -1578,6 +1624,8 @@ export function ChordSketchWorkspace() {
             </button>
           </form>
         </footer>
+        </>
+        )}
       </main>
 
       {/* Modals & Drawers */}

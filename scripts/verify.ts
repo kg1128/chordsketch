@@ -20,6 +20,8 @@ import {
 } from '../src/lib/chordpro';
 import { createStarterSong } from '../src/lib/sample-song';
 import {
+  computeFreePlayKeyRange,
+  identifyChordsFromMidiNotes,
   identifyChordsFromNotes,
   parseBottomUpNoteSequence,
   voiceChordSymbolToMidi,
@@ -244,6 +246,28 @@ async function main() {
     delete process.env.CHORDSKETCH_SHEETS_DIR;
     await fs.rm(tmpTestDir, { recursive: true, force: true }).catch(() => {});
   }
+
+  console.log('4b. Verifying Free Play MIDI Chord Identification & Key Range...');
+  const midiF = identifyChordsFromMidiNotes([41, 57, 60], 'flats');
+  assert.equal(midiF.notes.length, 3);
+  assert.equal(midiF.matches[0]?.symbol, 'F');
+
+  const midiD7Fsharp = identifyChordsFromMidiNotes([42, 50, 57, 60], 'sharps');
+  assert.equal(midiD7Fsharp.matches[0]?.symbol, 'D7/F#');
+
+  const midiCm7b5Bb = identifyChordsFromMidiNotes([46, 54, 58, 60, 63], 'flats');
+  assert.ok(
+    midiCm7b5Bb.matches.some((m) => m.symbol === 'Cm7b5/Bb' || m.symbol === 'Ebm6/Bb'),
+    `Expected Cm7b5/Bb or Ebm6/Bb, got ${midiCm7b5Bb.matches.map((m) => m.symbol).join(', ')}`
+  );
+
+  const midiSingle = identifyChordsFromMidiNotes([60], 'flats');
+  assert.equal(midiSingle.notes.length, 1);
+  assert.equal(midiSingle.noteText, 'C4');
+  assert.equal(midiSingle.matches.length, 0);
+
+  assert.deepEqual(computeFreePlayKeyRange([]), { startMidi: 36, endMidi: 96 });
+  assert.deepEqual(computeFreePlayKeyRange([28, 100]), { startMidi: 24, endMidi: 107 });
 
   console.log('ALL CHORDSKETCH v3 VERIFICATION CHECKS PASSED!');
 }

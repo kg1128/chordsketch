@@ -457,3 +457,80 @@ export function voiceChordSymbolToMidi(symbol: string): number[] {
   const uniqueSortedRh = [...new Set(rhMidis)].sort((a, b) => a - b);
   return [bassMidi, ...uniqueSortedRh];
 }
+
+const MIDI_FLAT_NAMES = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'] as const;
+const MIDI_SHARP_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'] as const;
+const DEGREE_LETTERS = 'CDEFGAB';
+
+/** How many chord tones are spelled with the letter their degree implies (F# is the 3rd of D, Gb is not). */
+function letterFitScore(symbol: string, roles: { note: string; degree: string }[]): number {
+  const rootIdx = DEGREE_LETTERS.indexOf(symbol.charAt(0).toUpperCase());
+  if (rootIdx < 0) return 0;
+  let score = 0;
+  for (const r of roles) {
+    const deg = r.degree.match(/\d+/);
+    const noteIdx = DEGREE_LETTERS.indexOf(r.note.charAt(0).toUpperCase());
+    if (!deg || noteIdx < 0) continue;
+    if ((noteIdx - rootIdx + 7) % 7 === (parseInt(deg[0], 10) - 1) % 7) score++;
+  }
+  return score;
+}
+
+/**
+ * Turns MIDI note numbers (any order) into a bottom-up note string and chord matches,
+ * choosing flats or sharps by which spelling names the best chord correctly.
+ * Ties follow `pref` (sharps when `pref === 'sharps'`, flats otherwise).
+ */
+export function identifyChordsFromMidiNotes(
+  midiNotes: number[],
+  pref: SpellingPreference = 'flats'
+): { noteText: string; useFlats: boolean; notes: SpelledNote[]; matches: ChordLookupMatch[] } {
+  const sorted = [...new Set(midiNotes.filter((n) => Number.isFinite(n)))].sort((a, b) => a - b);
+  if (sorted.length === 0) {
+    return { noteText: '', useFlats: pref !== 'sharps', notes: [], matches: [] };
+  }
+
+  const buildOption = (useFlats: boolean) => {
+    const pad = useFlats ? MIDI_FLAT_NAMES : MIDI_SHARP_NAMES;
+    const noteText = sorted
+      .map((n) => `${pad[((n % 12) + 12) % 12]}${Math.floor(n / 12) - 1}`)
+      .join(' ');
+    const result = identifyChordsFromNotes(noteText, pref);
+    const best = result.matches[0];
+    const fit = best ? letterFitScore(best.symbol, best.noteRoles) : -1;
+    return { noteText, useFlats, notes: result.notes, matches: result.matches, fit };
+  };
+
+  const primary = buildOption(pref !== 'sharps');
+  const alternate = buildOption(pref === 'sharps');
+  const chosen = alternate.fit > primary.fit ? alternate : primary;
+
+  return {
+    noteText: chosen.noteText,
+    useFlats: chosen.useFlats,
+    notes: chosen.notes,
+    matches: chosen.matches,
+  };
+}
+
+/**
+ * Computes the visible piano keyboard MIDI range for Free Play mode.
+ * Defaults to C2..C7 (61 keys) and expands cleanly to include extreme notes down to A0 or up to C8.
+ */
+export function computeFreePlayKeyRange(activeMidis: number[]): { startMidi: number; endMidi: number } {
+  let startMidi = 36; // C2
+  let endMidi = 96; // C7
+
+  if (activeMidis.length > 0) {
+    const min = Math.min(...activeMidis);
+    const max = Math.max(...activeMidis);
+    if (min < 36) {
+      startMidi = Math.max(21, Math.floor(min / 12) * 12);
+    }
+    if (max > 96) {
+      endMidi = Math.min(108, Math.floor(max / 12) * 12 + 11);
+    }
+  }
+
+  return { startMidi, endMidi };
+}

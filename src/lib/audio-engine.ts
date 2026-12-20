@@ -118,6 +118,31 @@ export function playSingleMidiNote(midi: number, durationSec = 0.9): void {
   triggerPianoVoice(ctx, masterCompressor, midi, ctx.currentTime + 0.01, durationSec, 0.78);
 }
 
+/**
+ * Starts a sustained piano voice for live MIDI free-play and returns an idempotent
+ * stop handle to release the note cleanly on Note Off / sustain pedal up.
+ */
+export function startLiveMidiNote(midi: number, velocity = 0.78): () => void {
+  const ctx = getAudioContext();
+  if (!ctx || !masterCompressor) return () => {};
+  const durationSec = 4.5;
+  const clampedVel = Math.max(0.18, Math.min(1, velocity));
+  const stopFn = triggerPianoVoice(ctx, masterCompressor, midi, ctx.currentTime + 0.005, durationSec, clampedVel);
+  activeStopHandles.add(stopFn);
+  let stopped = false;
+  const timer = setTimeout(() => {
+    stopped = true;
+    activeStopHandles.delete(stopFn);
+  }, 5000);
+  return () => {
+    if (stopped) return;
+    stopped = true;
+    clearTimeout(timer);
+    activeStopHandles.delete(stopFn);
+    stopFn();
+  };
+}
+
 export function playMidiVoicing(midis: number[], durationSec = 1.45, rollMs = 15): void {
   const ctx = getAudioContext();
   if (!ctx || !masterCompressor || midis.length === 0) return;

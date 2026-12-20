@@ -3,45 +3,12 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Check, Copy, Delete, Eraser, Piano, Play, Search, Volume2, X } from 'lucide-react';
 import { playChordSymbolOnce, playMidiVoicing, playSingleMidiNote } from '@/lib/audio-engine';
-import { identifyChordsFromNotes } from '@/lib/chord-voicer-and-lookup';
-import { getSpellingPreferenceForKey, type SpellingPreference } from '@/lib/music';
+import { identifyChordsFromMidiNotes, identifyChordsFromNotes } from '@/lib/chord-voicer-and-lookup';
+import { getSpellingPreferenceForKey } from '@/lib/music';
 import { useMidiChordCapture } from '@/lib/use-midi-chord-capture';
 
 const FLAT_PAD = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'] as const;
 const SHARP_PAD = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'] as const;
-
-const LETTERS = 'CDEFGAB';
-
-/** How many chord tones are spelled with the letter their degree implies (F# is the 3rd of D, Gb is not). */
-function letterFitScore(symbol: string, roles: { note: string; degree: string }[]): number {
-  const rootIdx = LETTERS.indexOf(symbol.charAt(0).toUpperCase());
-  if (rootIdx < 0) return 0;
-  let score = 0;
-  for (const r of roles) {
-    const deg = r.degree.match(/\d+/);
-    const noteIdx = LETTERS.indexOf(r.note.charAt(0).toUpperCase());
-    if (!deg || noteIdx < 0) continue;
-    if ((noteIdx - rootIdx + 7) % 7 === (parseInt(deg[0], 10) - 1) % 7) score++;
-  }
-  return score;
-}
-
-/**
- * Turns MIDI note numbers (low to high) into a bottom-up note string, choosing
- * flats or sharps by which spelling names the best chord correctly. Ties go to the song key.
- */
-function spellMidiNotes(midiNotes: number[], pref: SpellingPreference): string {
-  const spell = (pad: readonly string[]) =>
-    midiNotes.map((n) => `${pad[n % 12]}${Math.floor(n / 12) - 1}`).join(' ');
-  const options = (pref === 'sharps' ? [SHARP_PAD, FLAT_PAD] : [FLAT_PAD, SHARP_PAD]).map(
-    (pad) => {
-      const text = spell(pad);
-      const best = identifyChordsFromNotes(text, pref).matches[0];
-      return { text, fit: best ? letterFitScore(best.symbol, best.noteRoles) : -1 };
-    }
-  );
-  return options[1].fit > options[0].fit ? options[1].text : options[0].text;
-}
 
 interface ChordLookupPanelProps {
   songKey: string;
@@ -73,7 +40,7 @@ export function ChordLookupPanel({
   const midi = useMidiChordCapture(isMidi);
   useEffect(() => {
     if (!isMidi || midi.captured.length === 0) return;
-    setNoteInput(spellMidiNotes(midi.captured, pref));
+    setNoteInput(identifyChordsFromMidiNotes(midi.captured, pref).noteText);
   }, [isMidi, midi.captured, pref]);
 
   const appendNoteFromPad = (noteName: string) => {
